@@ -6,31 +6,27 @@ def outer_function():
 
     return inner_function
 
-inner = outer_function()
-inner()
+# inner = outer_function()
+# inner()
 
+def power(base):
+    def expo(exponent):
+        return base ** exponent
 
-# Closure : Closure is a nested function in which the outer function return the inner function and if inner function uses the local variavke of outer function then it remembers its value.
-def power(b):
-    def exp(e):
-        return b ** e
+    return expo
 
-    return exp
+expo1 = power(2) # base -> 2
+expo2 = power(3) # base -> 3
 
-inner1 = power(2)
-value1 = inner1(3)
-print(value1)
+print(expo1(3)) # 8
+print(expo2(3)) # 27
 
-inner2 = power(3)
-value2 = inner2(3)
-print(value2)
 
 # Lambda
 def sum(a, b):
     return a + b
 
-sum(2, 3) # 5
+value = sum(1, 2) # 3
 
 sum1 = lambda a, b: a + b
-value = sum1(4, 5)
-print(value)
+sum1(1, 2) # 3

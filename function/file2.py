@@ -1,27 +1,14 @@
-# Scope in python
-# There are three scope in python
-# 1. Global
-# 2. Enclosing
-# 3. Local
-
-
-name = "Anjali"
+name = "Rishi"
 
 def outer_function():
-    global name
-    name = "Gayetri"
+    name = "Mani"
+    print(name)
 
     def inner_function():
-        name = 'Shreya'
-        print(name) # Shreya
+        name = "Arpit"
+        print(name)
 
-    print(name) # Geyetri
     inner_function()
 
+print(name)
 outer_function()
-
-print(name) # Anjali
-
-
-
-

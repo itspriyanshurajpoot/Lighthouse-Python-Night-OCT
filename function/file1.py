@@ -64,3 +64,17 @@ def keyWord(**a):
         print(key, a[key])
 
 keyWord(name="ABC", age=20)
+
+
+# Nested function : A function inside another function is called nested function
+def outer_function():
+    print("I am outer function")
+
+    def inner_function():
+        print("I am inner function")
+
+    inner_function()
+
+
+
+outer_function()
